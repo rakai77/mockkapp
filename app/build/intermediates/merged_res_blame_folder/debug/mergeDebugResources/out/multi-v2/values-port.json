@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.mockapp-mergeDebugResources-43:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "/Users/rakaiwangsasatia/.gradle/caches/9.0.0/transforms/db298d5550d697199fc03c23ad5e2632/transformed/appcompat-1.6.1/res/values-port/values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}
